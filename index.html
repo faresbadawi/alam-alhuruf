@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>عالم الحروف: تطبيق الوالدين</title>
+<meta name="description" content="طريقة تشغيل تطبيق الوالدين للعبة عالم الحروف على أندرويد وآيفون">
+<meta name="theme-color" content="#b32c5d">
+<link rel="icon" href="symbol.png"><link rel="apple-touch-icon" href="symbol.png">
+<style>
+@font-face{font-family:B;font-weight:700;src:url(b7.woff2);font-display:swap}
+@font-face{font-family:B;font-weight:800;src:url(b8.woff2);font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#ffe3ec;color:#3a1c2b;font:18px/1.75 system-ui,"Noto Sans Arabic",sans-serif}
+main{max-width:620px;margin:auto;padding:24px 16px 48px}
+header{display:flex;align-items:center;gap:16px;margin-bottom:20px}
+header img{width:84px;height:84px;border-radius:24px}
+h1,h2,summary,.tab,.gross{font-family:B,system-ui,sans-serif}
+h1{font-size:32px;line-height:1.3;margin:0;font-weight:800;color:#8f1f48}
+header p{margin:0}
+h2{font-size:24px;line-height:1.4;margin:32px 0 12px;font-weight:800}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:#fff;border-radius:20px;padding:6px}
+.tab{border:0;background:none;color:inherit;font-size:20px;font-weight:700;min-height:52px;border-radius:15px;cursor:pointer}
+.tab[aria-selected=true]{background:#b32c5d;color:#fff}
+.teil{background:#fff;border-radius:24px;padding:20px;margin-top:12px}
+.gross{display:block;text-align:center;background:#23792f;color:#fff;text-decoration:none;font-size:23px;font-weight:800;padding:14px;border-radius:20px}
+.klein{font-size:16px;margin:10px 0 0}
+ol{list-style:none;margin:8px 0 0;padding:0}
+li.s{display:grid;grid-template-columns:76px 1fr;gap:16px;align-items:center;padding:16px 0;border-top:2px solid #ffe3ec}
+li.s:first-child{border-top:0}
+li.s svg{width:76px;height:76px;background:#ffe3ec;border-radius:20px;display:block}
+li.s b{display:block;font-size:19px}
+details{background:#fff;border-radius:20px;margin-top:10px}
+summary{font-size:19px;font-weight:700;padding:14px 20px;cursor:pointer}
+details>div{padding:0 20px 16px}
+details p{margin:0 0 8px}
+:focus-visible{outline:3px solid #1b6a9c;outline-offset:3px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<g id="qr" fill="none" stroke="#b32c5d" stroke-width="5"><rect x="0" y="0" width="13" height="13"/><rect x="25" y="0" width="13" height="13"/><rect x="0" y="25" width="13" height="13"/><path d="M25 27.5h6M35.5 25v7M25 35.5h13" /></g>
+<g id="geraet"><rect x="8" y="18" width="60" height="42" rx="9" fill="#b32c5d"/><rect x="14" y="24" width="48" height="30" rx="4" fill="#fff"/></g>
+<g id="handy"><rect x="21" y="6" width="34" height="64" rx="8" fill="#3a1c2b"/><rect x="25" y="12" width="26" height="50" rx="3" fill="#fff"/></g>
+</defs></svg>
+<main>
+<header><img src="symbol.png" alt=""><div><h1>عالم الحروف</h1><p>تطبيق الوالدين</p></div></header>
+
+<div class="tabs" role="tablist" aria-label="نوع الهاتف">
+<button class="tab" role="tab" id="t-a" aria-controls="a" aria-selected="true">أندرويد</button>
+<button class="tab" role="tab" id="t-i" aria-controls="i" aria-selected="false">آيفون</button>
+</div>
+
+<section class="teil" id="a" role="tabpanel" aria-labelledby="t-a">
+<a class="gross" href="https://github.com/faresbadawi/alam-alhuruf/releases/latest/download/alam.apk">تحميل التطبيق</a>
+<p class="klein">لأندرويد 10 أو أحدث. حجمه صغير جدًّا.</p>
+<ol>
+<li class="s"><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#handy"/><path d="M38 20v20M29 32l9 9 9-9M28 50h20" fill="none" stroke="#23792f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>ثبّت التطبيق</b>افتح الملف بعد تحميله. إذا سأل الهاتف، اسمح للمتصفح بتثبيت التطبيقات. هذا مرة واحدة فقط.</div></li>
+<li class="s"><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#geraet"/><text x="38" y="47" text-anchor="middle" font-size="22" font-weight="800" fill="#b32c5d" font-family="system-ui">×3</text></svg><div><b>افتح إعدادات الوالدين على الجهاز</b>اضغط زر الجهاز 3 مرات بسرعة، أو ضع بطاقة الوالدين عليه.</div></li>
+<li class="s"><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#qr" x="19" y="19"/></svg><div><b>امسح رمز الواي فاي</b>وجّه كاميرا الهاتف إلى الرمز على شاشة الجهاز، ثم اضغط «اتصال».</div></li>
+<li class="s"><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#handy"/><image href="symbol.png" x="27" y="26" width="22" height="22"/></svg><div><b>افتح تطبيق عالم الحروف</b>في المرات القادمة افتح إعدادات الوالدين ثم التطبيق، وهو يتصل وحده.</div></li>
+</ol>
+</section>
+
+<section class="teil" id="i" role="tabpanel" aria-labelledby="t-i" hidden>
+<p style="margin:0"><b>لا يحتاج الآيفون إلى تحميل أي شيء.</b> كل شيء موجود في صفحة داخل الجهاز نفسه. اقرأ الخطوات أولًا، لأن شبكة الجهاز بلا إنترنت.</p>
+<ol>
+<li class="s"><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#geraet"/><text x="38" y="47" text-anchor="middle" font-size="22" font-weight="800" fill="#b32c5d" font-family="system-ui">×3</text></svg><div><b>افتح إعدادات الوالدين على الجهاز</b>اضغط زر الجهاز 3 مرات بسرعة، أو ضع بطاقة الوالدين عليه.</div></li>
+<li class="s"><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#qr" x="19" y="19"/></svg><div><b>امسح رمز الواي فاي</b>وجّه الكاميرا إلى الرمز على شاشة الجهاز، ثم اضغط «انضمام».</div></li>
+<li class="s"><svg viewBox="0 0 76 76" aria-hidden="true"><use href="#geraet"/><use href="#qr" transform="translate(27 28) scale(.58)"/></svg><div><b>امسح الرمز الثاني</b>بعد الاتصال يظهر رمز جديد على شاشة الجهاز. امسحه لتفتح الصفحة.</div></li>
+<li class="s"><svg viewBox="0 0 76 76" aria-hidden="true"><path d="M28 32h-6v28h32V32h-6M38 46V14M28 23l10-10 10 10" fill="none" stroke="#1b6a9c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>ضعها على الشاشة الرئيسية</b>في سفاري اضغط زر المشاركة، ثم «إضافة إلى الشاشة الرئيسية». إذا لم تجد الزر، فاضغط أولًا على النقاط الثلاث.</div></li>
+</ol>
+<p class="klein">في المرات القادمة: افتح إعدادات الوالدين، واختر شبكة <bdi style="white-space:nowrap">Alam-Alhuruf</bdi> في إعدادات الواي فاي إن لم يتصل الهاتف وحده، ثم افتح الأيقونة.</p>
+</section>
+
+<h2>معلومات</h2>
+<details open><summary>ماذا أفعل بالتطبيق؟</summary><div><p>تسجّل الكلمات بصوتك، وتضيف صورك، وتختار المؤثرات، وتضبط الصوت والإضاءة ووقت اللعب.</p></div></details>
+<details><summary>الهاتف لا يجد الجهاز</summary><div>
+<p>تأكد أن إعدادات الوالدين مفتوحة على شاشة الجهاز. شبكة الجهاز تعمل فقط وهي مفتوحة، وتنطفئ بعد 15 دقيقة بلا استعمال.</p>
+<p>إذا قال الهاتف إن الشبكة بلا إنترنت، فابقَ متصلًا بها. هذا طبيعي.</p></div></details>
+<details><summary>كيف أربط الحروف بالقطع؟</summary><div><p>في إعدادات الوالدين على الجهاز اضغط «ربط الحروف»، ثم اضغط على الحرف، ثم ضع القطعة على الجهاز. لا تحتاج إلى الهاتف.</p></div></details>
+<details><summary>كيف أشغّل الجهاز وأطفئه؟</summary><div><p>التشغيل: اضغط الزر مرة واحدة.</p><p>الإطفاء: اضغط الزر ثانيتين حتى تكتمل الدائرة.</p></div></details>
+<details><summary>هل تذهب صورنا وتسجيلاتنا إلى الإنترنت؟</summary><div><p>لا. تبقى على الجهاز، والهاتف يتصل به مباشرة.</p></div></details>
+</main>
+<script>
+const $=x=>document.getElementById(x),zeig=k=>{for(const x of['a','i']){$(x).hidden=x!==k;$('t-'+x).setAttribute('aria-selected',x===k);$('t-'+x).tabIndex=x===k?0:-1}};
+for(const x of['a','i']){$('t-'+x).onclick=()=>zeig(x);$('t-'+x).onkeydown=e=>{if(/^Arrow(Left|Right)$/.test(e.key)){const n=x==='a'?'i':'a';zeig(n);$('t-'+n).focus()}}}
+const apple=/iPhone|iPad|iPod/.test(navigator.userAgent)||(/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1);
+zeig(location.hash==='#iphone'||(apple&&location.hash!=='#android')?'i':'a');
+</script>
+</body>
+</html>
