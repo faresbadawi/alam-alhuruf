@@ -11,4 +11,11 @@
 - أندرويد 10 أو أحدث: [تحميل التطبيق مباشرة](https://github.com/faresbadawi/alam-alhuruf/releases/latest/download/alam.apk)
 - آيفون: لا يحتاج إلى تحميل، الخطوات في صفحة الشرح.
 
+## دليل الاستعمال (PDF)
+
+- [بالعربية](https://faresbadawi.github.io/alam-alhuruf/Alam-Alhuruf-Guide-Arabic.pdf)
+- [English](https://faresbadawi.github.io/alam-alhuruf/Alam-Alhuruf-Guide-English.pdf)
+
 </div>
+
+**English:** parents' app and [user guide (PDF)](https://faresbadawi.github.io/alam-alhuruf/Alam-Alhuruf-Guide-English.pdf) for a toy that teaches the Arabic letters.
