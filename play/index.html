@@ -458,5 +458,6 @@ function male(){const t=T[spr];R.lang=spr;R.dir=spr=='ar'?'rtl':'ltr';R.dataset.
 $('karten').onclick=e=>{const k=e.target.closest('.karte');if(!k)return;stopp();offen=+k.dataset.n;schritt=0;fenster();dlg.showModal();dlg.scrollTop=0;if(hoerbar>=0)sprich(hoerbar)};
 document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{if(b.dataset.l!=spr)wechsel(b,()=>{spr=b.dataset.l;merk('alam-s',spr)})});document.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{if(b.dataset.w!=welt)wechsel(b,()=>{welt=b.dataset.w;merk('alam-w',welt);if(MENGE.r+MENGE.b==1){MENGE.r=+(welt=='r');MENGE.b=+(welt=='b')}})});
 const seher=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting){e.target.classList.add('sicht');seher.unobserve(e.target)}}),{threshold:.12});addEventListener('scroll',()=>woBin(),{passive:true});
-welt=gem('alam-w')=='b'?'b':'r';spr=T[gem('alam-s')]?gem('alam-s'):'ar';if(welt=='b'){MENGE.r=0;MENGE.b=1}male();requestAnimationFrame(()=>setTimeout(starte,60));
+welt=gem('alam-w')=='b'?'b':'r';const ausLink=new URLSearchParams(location.search).get('lang');if(['ar','de','en'].includes(ausLink))merk('alam-s',ausLink);spr=['ar','de','en'].find(l=>l==ausLink)||(T[gem('alam-s')]?gem('alam-s'):'ar'); // Link mit ?lang=de oder ?lang=en
+if(welt=='b'){MENGE.r=0;MENGE.b=1}male();requestAnimationFrame(()=>setTimeout(starte,60));
 </script></body></html>
