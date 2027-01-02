@@ -15,6 +15,7 @@
 
 - [بالعربية](https://faresbadawi.github.io/alam-alhuruf/Alam-Alhuruf-Guide-Arabic.pdf)
 - [English](https://faresbadawi.github.io/alam-alhuruf/Alam-Alhuruf-Guide-English.pdf)
+- [Deutsch](https://faresbadawi.github.io/alam-alhuruf/Alam-Alhuruf-Guide-German.pdf)
 
 </div>
 
